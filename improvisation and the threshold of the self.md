@@ -1,32 +1,29 @@
 ---
-
-aliases: 
-tags: 
+aliases:
+tags:
 type: book chapter
-platform: 
+platform:
+title: "Threshold of the Self: Dancing and Nondual Awareness"
 status: in progress
-status-updated: "20261028"
+status-updated: "20261128"
 csl: /Users/skiptime/Resilio_ske_Drive/pandoc/chicago-author-date-16th-edition.csl
-
 ---
 
-# Threshold of the Self: Dancing and Nondual Awareness
+### Keywords
 
-_keywords:_ dance improvisation, somatic practice, embodiment, sense of self, predictive processing, practice research, flow, nonduality
+dance improvisation, somatic practice, embodiment, sense of self, predictive processing, practice research, flow, nonduality
 
-_biography:_ 
+### Biography
 
 Simon Ellis works with choreography, filmmaking and words and has expertise in practice research. He was born in Aotearoa New Zealand, but lives in the UK and is the Director of C-DaRE (Centre for Dance Research) at Coventry University. He grew up in a family where questions about politics, science and technology were part of everyday conversation, and his work as an artist-scholar continues to be shaped by those questions and conversations. www.skellis.net
 
-## Abstract
+# Abstract
 
 This chapter examines a threshold in improvised dancing: between knowing one is dancing and ceasing to be aware that there is a 'one'. Drawing on authentic movement practice with dancer Katye Coe, retrospective dialogue and informal micro-phenomenological interviews with Rosemary Lee, it proposes a six-part architecture of the improvisations and distinguishes _deep sensory dancing_, in which the sensing self remains, from _being danced_, in which that same self appears to be absent. The chapter tests a nondual reading of these experiences against five alternatives (absorption, experience without explicit self-awareness, attenuated agency, flow and skilled automaticity) and argues that the evidence underdetermines between them. Predictive processing is then used to reframe somatic expertise as an attentional rather than motor skill. The chapter contributes a refined account of 'being moved' while dancing, a model of somatic expertise and an approach to practice research that tests first-person accounts against rival explanations.
 
-## Introduction: dancing and being danced
+# Introduction: dancing and being danced
 
-> The urge to transcend self-conscious selfhood is, as I have said, a principal appetite of the soul. 
-
-<div style="text-align: right">– Aldous Huxley [-@huxley-1954-doors p.67]</div>
+> The urge to transcend self-conscious selfhood is, as I have said, a principal appetite of the soul [@huxley-1954-doors p.67].
 
 The alarm sounds.
 
@@ -46,7 +43,7 @@ In the following pages I pay close attention to this threshold across which agen
 
 But I am getting ahead of myself.
 
-## Approaching the threshold
+# Approaching the threshold
 
 In the northern autumn of 2023 professional dancer Katye Coe and I were practising together in the studio at Coventry University. I had been working with authentic movement for many years – as had Katye – and we gravitated towards experimental versions of the practice. In early 2024 we were given the opportunity to continue our studio-based dancing as part of a broader research project called _Losing Oneself_.[^losing] That dancing in the northern hemisphere winter of 2024 lies at the heart of this writing.[^git]
 
@@ -56,9 +53,7 @@ Although in this writing I focus on the threshold between seemingly dual and non
 
 Earlier in the studio work we did however allude to similar points of transition without using the word _threshold_. We discussed the way 'attention spreads out' or flattens; how the choice to respond or not respond (to internal stimuli or sensation) softens or disappears; when the distinction between movement and sensation blurs; and how one's sense of agency is lost and regained. We talked of how pain or sound can jump the mover back to themselves, and how 'I-ness' becomes less defined: 
 
-> if we are thinking about non duality, like the I-ness or the me-ness gets less defined as the adventure carries on. But I come back intermittently. 
-
-<div style="text-align: right">– Coe, 2 February 2024 am</div>
+> if we are thinking about non duality, like the I-ness or the me-ness gets less defined as the adventure carries on. But I come back intermittently (Coe, 2 February 2024 am).
 
 Katye's words reveal the extent to which we were framing our thinking and experience through the lens of nonduality. This is not surprising given the original premise and title for the pilot funding. In that same conversation on 2 February 2024 I spoke of 'where [the dancing] _becomes_ a singular dimension. There's no sort of sense ... There's no out or in ... or when'. It was not until the final studio sessions that I started to imagine that the broader research project could focus precisely on the moment in time when one seems to slip out of time and out of oneself. 
 
@@ -68,7 +63,7 @@ Nearly two and a half years after the initial studio-based research and while I 
 
 The chapter therefore draws on first-person accounts of dancing, unstructured conversations between Katye and me after dancing, micro-interviews on the threshold hosted by Rosemary, and desk-based research.[^other-data] It is as much an argument about practice research methods as about dancing. Rather than let the nondual framing with which the project began confirm itself, I test it against five other accounts and treat what cannot be decided between them as a finding.
 
-## Authentic movement: awareness while dancing
+# Authentic movement: awareness while dancing
 
 Our research-dancing was a somatic practice called authentic movement, which normally involves two people taking turns in two different roles: a mover-dancer who improvises movement with eyes closed, and a viewer or witness who observes. Both the mover and witness attempt to avoid making judgements on any aspect of the experience. Each iteration of the practice is usually followed by a period of reflection between the two participants[^am] – something Katye and I only did after we had both danced.
 
@@ -82,27 +77,27 @@ Given these aspects of the movement practice, I suspect that our version of auth
 
 The research is distinct from work that analyses movement [e.g. @koch-2011-movement], isolates specific experiential qualities [e.g. @sheets-johnstone-2011-movement; @sheets-johnstone-2011-primacy; @ehrenberg-2015-kinesthetica] or in which artist-scholars present discrete episodes of practice research [see @ellis-2023-ecosystemic]. Instead, the research presented here offers a phenomenological cross-section of _awareness while dancing_. I treat this awareness as the corporeal and material substrate of both the experience itself and its analysis.
 
-## Architecture of the experience
+# Architecture of the experience
 
 The trajectory or architecture of each improvisation became clear through the practice and is described in the retrospective conversations with Katye Coe and with Rosemary Lee. It consists of six parts that to some extent overlap experientially. I have called them: _entering the practice / crossing a threshold_; _serial sensory tracking_; _widening of attention_; _deep sensory dancing_; _being danced_; and _ending / return to ordinary life_. Although written here in a linear way, these layers are not necessarily linear progressions.
 
-### Entering the practice / Crossing a threshold
+## Entering the practice / Crossing a threshold
 
 The improvisations do not so much leave ordinary life behind as establish a temporary set of conditions in which ordinary life, bodily sensation, memory, thought, image and movement are received differently. These conditions are important: the near silence, the witness, the room and the clear commitment to non-judgement form a porous container that affords the two people the capacity to trust each other, and for the mover to enter, deepen and return. 
 
 As Katye describes it, 'there's a threshold. There [are] many thresholds but first is to actually just go into space and begin' (Coe, 14 February 2024 am). This crossing expresses commitment: 'I'm committing to kind of going where I go, or going where this goes for however long the 25 minutes feels like or for however long 25 minutes is' (Coe, 14 February 2024 am).
 
-### Serial sensory tracking
+## Serial sensory tracking
 
 The practice is repeatedly described by the two of us as beginning through sensation: weight (or gravity), pressure, skin, temperature, tone, breath and movement. Katye calls sensation the 'gateway threshold' (Coe, 14 February 2024 pm), and also describes tracking sensations: 'I noticed this, and then I noticed that and then I noticed this, or I stay with this' (Coe, 8 February 2024 am). This initial experience is not deliberate body scanning, since sensations seem to come to awareness rather than be searched for, but there is still a sense of awareness shifting as if in series from noticing one aspect of the body to another. 
 
 Movement and awareness appear to form a reciprocal process in which 'sensing movement precipitates more movement, which precipitates more sensory information' (Ellis, 4 May 2026). Katye, however, questions the circularity implied by reciprocity: she is 'not saying that that's not happening', but experiences it as something that 'just keeps going somewhere else' (Coe, 2 February 2024 am), until the distinction between sensation and movement begins to blur.
 
-### Widening of attention
+## Widening of attention
 
 Serial sensory tracking starts to diminish as attention widens. Katye describes this shift as if 'it spreads out. And therefore [...] the hierarchy of attention, it becomes like very flat' (Coe, 8 February 2024 am) and wide: 'a wideness of seeing and a wideness of feeling' (Coe, 1 February 2024 am). Such a change from tracking to widening is as if the information presented to awareness through sensations in the body goes from happening in series to happening in parallel, and becomes less like attending to separate sensations and more akin to inhabiting a _field_ of bodily, perceptual and imaginal events. 
 
-### Deep sensory dancing
+## Deep sensory dancing
 
 In the conversations with Rosemary, I describe the 'flow of awareness' (Ellis, 4 May 2026) as deep sensory dancing. These are sensations in the body which could be named sequentially but that do not feel sequential in experience:
 
@@ -110,7 +105,7 @@ In the conversations with Rosemary, I describe the 'flow of awareness' (Ellis, 4
 
 This kind of experience of dancing feels full, effortless and hard to disturb, but there is also clearly a self present as one who senses: 'some self at the centre of this, noticing those things' (Ellis, 4 May 2026). That self is not grasping or forcing the dance, though it does still select, 'almost like I'm picking and choosing, but very subtly' (Ellis, 4 May 2026). When I reach for an image of it, it is of 'a [...] complex orchestra and I'm the conductor', but I qualify this almost at once: 'I'll say running the show. It's just not quite right, though. It's much more kind of like it's a symbiotic thing' (Ellis, 4 May 2026). What I am calling deep sensory dancing, then, retains a self at its centre whose role is less to direct than to sense and to notice.
 
-### Being danced
+## Being danced
 
 The improvised dancing continues to deepen but changes to being an experience without a self doing the sensing. Sensations are no longer differentiated from one another, nor named or labelled, and although awareness remains it does not feel as if it is _mine_ in the usual way; my agency in the experience is diminished or displaced. My sensitivity to time and space disappears as if those dimensions cease. The body does not vanish; the bounded, skin-contained, self-owned body vanishes. What appears instead is less like being _out of body_ or disembodied, and more like what I describe to Rosemary as 'all body':
 
@@ -128,17 +123,15 @@ Rosemary describes this return as 'refinding your edge', and I recognise it as a
 
 The difference between deep sensory dancing and being danced is stark, even if the entry into being _all body_ as a feature of being danced is slippery and nigh impossible to pinpoint. Furthermore, my experiential hunch is that I oscillate between the two kinds of dancing. Two phenomenological features of this relation are clear. First, the experience of dancing without the sensing self – being danced – only becomes apparent once that self returns. Second, the sense of an I appears to oscillate between presence and absence. In one conversation with Katye, I describe this oscillation as being 'up and over the threshold and down and over', with the line becoming 'much much greyer or more slippery' (Ellis, 14 February 2024 pm).
 
-### Ending / Return to ordinary life
+## Ending / Return to ordinary life
 
 Because the improvisations were timed and ended with an alarm, the return to ordinary life would happen from either deep sensory dancing or being danced. The harshness and potential discombobulation of the ending would depend on which kind of dancing experience was interrupted. As Katye observes, 'it's clear, like there's a reorienting that goes on and there's a kind of coming back that's happening' (Coe, 9 February 2024 pm).
 
-## Testing the nondual framing
+# Testing the nondual framing
 
-### Embodiment and nondual awareness
+## Embodiment and nondual awareness
 
-> Spend enough time in the hyper-awareness of improvisation and you will undoubtedly begin to question [...] the structure of self.
-
-<div style="text-align: right">– Kent De Spain [-@despain-2014-landscape p.52]</div>
+> Spend enough time in the hyper-awareness of improvisation and you will undoubtedly begin to question [...] the structure of self [@despain-2014-landscape p.52].
 
 We tend to perceive ourselves as subjects seeing the world 'as a field of objects to be endlessly manipulated, optimized, and exploited' [@sacasas-2022-two]. Curiously, this *world* includes our own bodies, and it is telling, in everyday English, that we describe ourselves as *having* a body. But when I say, 'I have a body', who is the *I* that *has* a body, and how is that *I* distinguishable from that body?
 
@@ -162,7 +155,7 @@ Such convergence between the descriptions of our practice of authentic movement 
 
 And so I need to take care here.
 
-### Methodological and interpretive risks
+## Methodological and interpretive risks
 
 First-hand experiential and subjective knowledge is fundamental to practice research and also in complex phenomena like movement improvisation or body-awareness practices. Such first-hand accounts provide access to details of corporeal and embodied experiences unavailable to external observers. Furthermore, critical reflection and shared articulation are made possible by retrospective discussion and analysis.
 
@@ -170,7 +163,7 @@ Yet the retrospective conversations that comprise a key part of the methods of t
 
 A further risk concerns not only the retrospective character of the conversations but their initial framing. From the immediate post-practice discussions with Katye to the later conversations with Rosemary Lee, nonduality was already present as a possible way of understanding the experiences. Surely this framing conceptually primed the conversations, tuning us to notice specific features and reach for nondual language while making other descriptions or interpretations less available. The accounts were therefore not simply later interpreted through a nondual lens but were partly produced through it.
 
-### Evidential underdetermination
+## Evidential underdetermination
 
 These risks do not rule out that the experiences of *being danced* in the practice were nondual; the risks are more like methodological caveats. The experiential evidence and retrospective conversations suggest that nondual awareness is one of several plausible ways of making sense of these experiences. This is a form of evidential underdetermination in that the available evidence is compatible with more than one plausible explanation or interpretation and therefore cannot, by itself, determine which is most likely and should be accepted [@stanford-2023-underdetermination].
 
@@ -188,9 +181,9 @@ The two lists focus on the phenomena for which the retrospective and experientia
 | Reduced cognitive interference            |                                                   |
 | Effortless continuation                   |                                                   |
 
-Table: Table 1. Phenomena of deep sensory dancing and being danced
+Table: Phenomena of deep sensory dancing and being danced
 
-### Making sense of the phenomena
+## Making sense of the phenomena
 
 The phenomenology of these experiences is reasonably clear. What remains uncertain is how to account for it. If _nondual awareness_ is one possible way of framing or interpreting these retrospective experiential data, then _absorption_, _experience without explicit self-awareness_, _attenuated sense of agency_, _flow_ and _skilled automaticity_ are five others. Some of these alternatives describe the overall character of the experience, while others offer possible cognitive accounts of how features of it might arise.
 
@@ -206,9 +199,7 @@ A _sense of agency_ refers to the 'experience of controlling one's own actions' 
 
 _Flow_ describes complete involvement in an activity, characterised by concentrated attention, reduced self-consciousness, altered time, intrinsic pleasure and a merging of action and awareness [@csikszentmihalyi-1990-flow]. _Flow_ overlaps considerably with _absorption_ and accounts well for _deep sensory dancing_. It fits _being danced_ less clearly because _flow_ ordinarily includes an implicit sense of control rather than the apparent disappearance of the sensing self or diminished feeling of agency. Nevertheless, _flow_ is commonly associated with a loss of self:
 
-> This is when the person, involved in the activity, loses their idea of self and blends in with the environment or the activity they are completing. For example, a dancer on stage will lose their ability to separate themselves from the dance. 
-
-– Hefferon and Ollis [-@hefferon-2006-just p.143]
+> This is when the person, involved in the activity, loses their idea of self and blends in with the environment or the activity they are completing. For example, a dancer on stage will lose their ability to separate themselves from the dance [@hefferon-2006-just p.143].
 
 Yet these losses may not be of the same kind. Lynch and Troy found that the 'loss of self-consciousness' dimension of flow did not correlate with the 'self-transcendence' dimension of nondual experience, suggesting that nonduality involves 'a specific alteration in the self-concept that flow experience alone does not seem to account for' [@lynch-2021-role p.1649]. Their distinction maps closely onto the one between _deep sensory dancing_, in which self-consciousness quietens but the self that senses remains, and _being danced_, in which that same self appears to be absent.
 
@@ -232,7 +223,7 @@ Table 2 maps each of these accounts against the five phenomena of _being danced_
 | Absence of naming and labelling | yes | partly | yes | no | partly | no |
 | Dissolution of bodily boundaries | yes | partly | no | no | partly | no |
 
-Table: Table 2. Alternative accounts mapped against the phenomena of being danced
+Table: Alternative accounts mapped against the phenomena of being danced
 
 _Nondual awareness_ is the only account that addresses every row. That should not be read as confirmation: it is also what one would expect if, as I suggest above, the accounts were produced through a nondual lens. It is more useful to ask in which rows _nondual awareness_ is the only account to score 'yes'. There are two. The first is the disappearance of the self that senses. _Attenuated agency_ and _skilled automaticity_ both concern a loss of control, but what disappears in being danced is not the one who controls so much as the one who senses, 'some self at the centre of this' (Ellis, 4 May 2026). _Flow_ quietens the self that monitors and evaluates, but, on the reading of Lynch and Troy's findings above, not the self that senses. _Absorption_ accounts for that disappearance only as part of a general restructuring of the self. The second is the dissolution of bodily boundaries, the sense that 'the skin dissolves' (Ellis, 19 May 2026), which _absorption_ and _flow_ touch only through a more general loss of self, and which the remaining accounts do not address at all. 
 
@@ -242,11 +233,9 @@ The most economical reading would treat _absorption_ and _flow_ as broad descrip
 
 These accounts describe aspects of what Katye and I experienced, but they do not explain how the practice made those experiences possible. Authentic movement involves no expectations of _correct_ or _good_ movement, and no outward standard of virtuosity. For all intents and purposes, Katye and I appear to do very little while dancing, sometimes nothing at all. The practice looks rather simple or everyday even when it feels complex, rich and anything but everyday. What, then, are we actually practising? What is our expertise in this practice? And what role does movement play in reorganising how we perceive and respond to experience?
 
-## The practice: attention and precision weighting
+# The practice: attention and precision weighting
 
-> If we think that we know something objective about ourselves or the world, then whatever that something is that we think we know, will condition our subsequent enquiry into the nature of experience.
-
-<div style="text-align: right">– Rupert Spira [-@spira-2008-transparency p.10]</div>
+> If we think that we know something objective about ourselves or the world, then whatever that something is that we think we know, will condition our subsequent enquiry into the nature of experience [@spira-2008-transparency p.10].
 
 The neuroscientist Anil Seth's account of perception as 'controlled hallucination' draws on predictive processing to explain the nature of conscious experience [@seth-2021-being]. In brief, predictive processing proposes that perceptual systems generate predictions about incoming sensory information based on prior experience – or priors – and compare these predictions with sensory signals. Perception emerges through an ongoing exchange between predictions passing down from the brain's existing model of the world and signals passing up from the senses. When sensory signals differ from what was predicted, the resulting prediction errors prompt the brain to revise its predictions. These perceptual best guesses are 'a reaching out from the brain to the world, a writing as much as a reading', and are what the philosopher Andy Clark playfully calls 'controlled hallucinations' [@clark-2016-surfing p.195].
 
@@ -266,7 +255,7 @@ My hunch is that somatic expertise develops alongside attentional expertise [see
 
 Such a cycle of up- and down-weighting may help explain how deep sensory dancing becomes sustained, richly sensorial and seemingly less deliberately _conducted_. It does not, however, explain the threshold into being danced or establish that the _one_ who senses actually disappears. That remains the more difficult question that I have not been able to answer.
 
-## What the threshold offers
+# What the threshold offers
 
 Three things follow from this work, and each has emerged from the practice that started in silence in the studio. 
 
@@ -276,11 +265,9 @@ The second concerns expertise. If the predictive-processing account holds, exper
 
 The third, and perhaps the most portable beyond the field, concerns practice research as method. First-person accounts are central to practice research, but they often stand as their own warrant. Here I have tried something different: to gather those accounts through several means (dancing, dialogue and informal micro-phenomenological questioning) and then hold them against rival explanations from contemplative traditions, philosophy and cognitive science, accepting that the evidence underdetermines which is most plausible or accurate. That underdetermination is a finding and not a failure of the research. Some features of experience, like the absence of the sensing self, may be available only retrospectively and only as a gap in memory, which sets a limit on what first-person methods can recover [cf. @petitmengin-2006-describing]. Being exposed in this way, about what practice research can and cannot settle, is both a strength and a weakness. It is also what opens practice research to methodological exchange and collaboration across disciplines, in which first-person accounts and other forms of evidence can test one another.
 
-## An afterthought: non-dancing
+# An afterthought: non-dancing
 
-> Perhaps we shouldn't find it surprising that people regularly experience spaceless and timeless states in meditation, embodied as a "oneness" that no longer takes on the character of being a separate "self." All three of these perceptions – space, time, and self – have been revealed by neuroscience and physics to be a distortion of what we now understand to be the underlying physical reality. These perceptions can even be considered illusions in one sense of the word. 
-
-<div style="text-align: right">– Annaka Harris [-@harris-nodate-meditation]</div>
+> Perhaps we shouldn't find it surprising that people regularly experience spaceless and timeless states in meditation, embodied as a "oneness" that no longer takes on the character of being a separate "self." All three of these perceptions – space, time, and self – have been revealed by neuroscience and physics to be a distortion of what we now understand to be the underlying physical reality. These perceptions can even be considered illusions in one sense of the word [@harris-nodate-meditation].
 
 I want to end in speculation. 
 
@@ -305,13 +292,11 @@ It strikes me now, many years into this research, that _being danced_ has very l
 
 [^other-data]: The broader project also included self-reporting questionnaires and various forms of video and photographic documentation. Initial literature searches focusing on dance improvisation, consciousness and mindfulness practices occurred in early 2024 (led by Michaela Gerussi), and I later picked up and expanded on Michaela's work as part of the development of this writing. Analysis of the self-reporting questionnaires was finished by Merritt in September 2024 but is not included in this chapter for reasons of methodological coherence.
 
----
-
-## Acknowledgements
+# Acknowledgements
 
 Thanks to the research team Katye Coe, Michaela Gerussi and Merritt Millman for their deep and productive collaboration. Thanks also to Rosemary Lee, Hetty Blades, Sarah Whatley, Christian Kronsted, Jonathan Burrows, Scott deLahunta, and my colleagues at C-DaRE with whom I share lively and rich conversations. Lastly, thanks to the University of Coventry for the small pot of internal funding that made the pilot research possible.
 
-## links
+# links
 
 - [[authentic movement]]
 - [[Seth and Tsakiris - Being a Beast Machine]]
@@ -320,6 +305,6 @@ Thanks to the research team Katye Coe, Michaela Gerussi and Merritt Millman for 
 - [[confusing self-consciousness with consciousness]]
 - [[subject-body and object-body]]
 
-## References
+# References
 
  
