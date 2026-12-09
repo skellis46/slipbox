@@ -43,7 +43,7 @@ This again raises the role of training and practice in *developing* embodiment. 
 - Distinguishing bodily knowing from being able to articulate or describe that knowing.
 - Distinguishing **kinds of knowing** from the map's **evidence and knowledge modes**, which name how a phenomenon is investigated rather than necessarily what kind of knowledge is involved.
 
-Both bear directly on the body problem. They are kept in the [candidate pool](../future-tests/candidate-pool.md) (as C06 and C07) rather than opened as active tests; C07 was later split, and part of it became [BT-07](BT-07-knowing-and-evidence.md). The wider proposal that an ideal boundary test should both examine the map and develop the chapter's argument is recorded there as a selection preference.
+Both bear directly on the body problem. They are kept in the [candidate pool](candidate-pool.md) (as C06 and C07) rather than opened as active tests; C07 was later split, and part of it became [BT-07](BT-07-knowing-and-evidence.md). The wider proposal that an ideal boundary test should both examine the map and develop the chapter's argument is recorded there as a selection preference.
 
 ## Limitation
 

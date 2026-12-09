@@ -1,12 +1,6 @@
-# Current summary
+# Map boundary test method
 
-*Where the project stands now. Updated by SE at the end of each working session. Most of this text was written by LLM (ChatGPT) in exchange with SE between 8 October and 5 November 2026 and moved here from the README on 26 November 2026; the current position is by LLM (Claude). For what has changed since last time, see [updates for SdH](updates%20for%20SdH.md).*
-
-Updated: 26 November 2026
-
-## Purpose
-
-This folder records the development of a chapter by SE and SdH for *Embodiment and Dance: A Reader on Somatic Thinking, Practice and Research*. The chapter proposal has two parts: a cross-disciplinary examination of conceptions of embodiment and an articulation of **the body problem** – the body is central to experience but difficult to articulate, evidence or value within dominant knowledge systems. Dance makes the tension visible rather than resolving it.
+*The premises behind the map and how a boundary test is run. This covers SE's boundary testing with an LLM, not SdH's work with the trade literature. These change rarely. Most of this text was written by LLM (ChatGPT) in exchange with SE between 8 October and 5 November 2026; it was moved from the README on 26 November 2026 and renamed from `current-summary.md` by LLM (Claude) on 9 December 2026. For where the tests stand, see the [README](README.md#overview).*
 
 Our immediate focus is not adding references to the existing maps. It is establishing what their boundaries might be and testing these boundaries against specific examples.
 
@@ -60,19 +54,11 @@ Proceed **one test at a time**:
 
 A new map category is **not** the automatic response to a difficult test.
 
-## Current position – 26 November 2026
+### Recording a test
 
-*Status summary written by LLM (Claude) on 26 November 2026 from the boundary-test files and lab book, for SE and SdH to check.*
+Working convention (moved from the 16 October 2026 historical section): always name and briefly characterise the relevant map conception, name the specific author's account and briefly justify its selection. Mark source quotations, source-based paraphrases, **SE** proposals, **LLM** interpretations and findings agreed by SE and the LLM distinctly. The conception labels are provisional map categories devised by SE and LLM (ChatGPT), not Lux et al.'s categories. Stop at a defensible provisional finding rather than pursuing every emerging question; unresolved is a legitimate result.
 
-- **BT-01**, relational bodily encounters: question agreed, no finding.
-- **BT-02**, embodiment without experience: provisionally concluded (8 October). The passive walker fits bodily constraint / affordance but sits uneasily within Lux's biologically oriented levels; the poor fit is retained as informative.
-- **BT-03**, awareness: suspended without a finding (14 October).
-- **BT-04**, degrees of embodiment: provisionally concluded (5 November).
-- **BT-05**, ordinary bodily habit: provisionally concluded (5 November).
-- **BT-06**, communicating bodily knowing: provisionally concluded (5 November).
-- **BT-07**, kinds of knowing and their evidence: open. Both stage findings agreed (19 November); waiting on SdH's view of the proposed change to the map key.
-
-No findings changed on 26 November 2026. That session reorganised the record for legibility and attribution; see the [lab book](lab-book.md) entries for that date.
+## Unresolved
 
 Other possible lines include ethics as a transversal concern and traditions which might not understand bodies through 'embodiment' at all. No new categories or literature coverage programme have been authorised.
 

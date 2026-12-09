@@ -11,7 +11,7 @@ Sdh/SE met online (90 minutes) / next meeting Monday 11/1/27 from 09:00 - 10:30 
 
 Updated: 26 November 2026
 
-A short working list for SE. It points to the detailed records; it does not replace them. Tick or delete items as they are done. Possible future boundary tests live in the [candidate pool](future-tests/candidate-pool.md); this list only names the ones currently in view.
+A short working list for SE. It points to the detailed records; it does not replace them. Tick or delete items as they are done. Possible future boundary tests live in the [candidate pool](boundary-tests/candidate-pool.md); this list only names the ones currently in view.
 
 ## Waiting on SdH
 
@@ -26,9 +26,9 @@ A short working list for SE. It points to the detailed records; it does not repl
 
 ## Tests not finished
 
-See the current position in the [current summary](current-summary.md#current-position--26-november-2026).
+See the [overview](README.md#overview).
 
-## Possible next tests (details in the [candidate pool](future-tests/candidate-pool.md))
+## Possible next tests (details in the [candidate pool](boundary-tests/candidate-pool.md))
 
 - **C07b** – does the map as a whole assume propositional knowledge is the norm? Sources: Pakes (2003, 2009); Borgdorff (2012) as a challenge.
 - **C09** – embodiment as an achievement of practice (Mehling 2011).

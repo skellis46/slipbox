@@ -2,16 +2,26 @@
 
 Brief session summaries for SdH. Entries from 8 October to 5 November 2026 were written by LLM (ChatGPT) and from 19 November by LLM (Claude); on 26 November 2026 their pronouns were made consistent with the convention. Each new dated entry goes **above** earlier entries; times are UK local time and refer to when the summary was recorded.
 
+## 9 December 2026, 12:25 GMT – fewer files
+
+*Written by LLM (Claude) for SE. For information; nothing here needs your approval.*
+
+- **Start with the [README](README.md):** it now carries a plain-English overview of the aim and of each boundary test, readable without knowing the process. The instructions for LLMs are in it too; `llm-handoff.md` is gone.
+- **Map boundary test method:** the current summary is now [map-boundary-test-method.md](map-boundary-test-method.md): the premises behind the map and how a boundary test is run. It covers SE's boundary testing, not your trade-literature work, and changes rarely.
+- **Candidate pool:** moved into `boundary-tests/` and cut to the live candidates. Used or dropped ones keep a one-line entry so old references still make sense.
+- **BT-03 and BT-04:** their long working records were removed; each file links to the full version in the git history. BT-03's is the main record of drift.
+- **No change to findings.** BT-07 still waits on your view of the proposed change to the map key.
+
 ## 26 November 2026, 13:00 GMT – the record reorganised for legibility
 
 *Written by LLM (Claude) for SE. For information; nothing here needs your approval.*
 
 - **Boundary tests:** each now opens with a short table (opened, status, who agreed the question, who wrote the text), a summary, its origin and where it stands. Older working material is kept below as a labelled historical record.
 - **Who is speaking:** "we" now means SE and SdH only; any other combination is named. LLM text is labelled with the model: ChatGPT for 8 October to 5 November (identified from the git history) and Claude from 19 November.
-- **New files and names:** the [README](README.md) is now a short "start here" page, and the project's thinking and current position are in the [current summary](current-summary.md). `decisions.md` is now the [lab book](lab-book.md), and this file was renamed from "scott updates".
+- **New files and names:** the [README](README.md) is now a short "start here" page, and the project's thinking and current position are in the [current summary](map-boundary-test-method.md). `decisions.md` is now the [lab book](lab-book.md), and this file was renamed from "scott updates".
 - **Lab book:** it records only changes to the map, the method (including joint process decisions, such as the trade literature joining the repository) and the conventions, plus moments of LLM drift. Opening and closing tests is recorded only in the test files.
 - **Drift:** the [first drift entry](lab-book.md#2026-10-14--drift--recorded-26-november-2026--bt-03) is BT-03 (14 October), when the LLM followed its nose into questions about consciousness and presented an existing idea as SE's own. This bears on SdH's question of 20 November ([meeting notes](meeting-notes-sdh-se.md#20261120---online)) about how SE notices drift.
-- **Fewer files:** the somatic expertise note is folded into the [candidate pool](future-tests/candidate-pool.md) (C08); the source inventory and the duplicate proposal are removed; candidate C13 is removed because it was BT-03 itself.
+- **Fewer files:** the somatic expertise note is folded into the [candidate pool](boundary-tests/candidate-pool.md) (C08); the source inventory and the duplicate proposal are removed; candidate C13 is removed because it was BT-03 itself.
 - **No change to findings:** [BT-07](boundary-tests/BT-07-knowing-and-evidence.md) still waits on SdH's view of the proposed change to the map key.
 
 ## 19 November 2026, 12:38 GMT – BT-07 findings and a proposed change to the map key
@@ -36,14 +46,14 @@ Brief session summaries for SdH. Entries from 8 October to 5 November 2026 were 
 - **Conceptual source:** Ingold's (2001, 2013) education of attention and learning through making complicate communication understood only as transfer of ready-made knowledge.
 - **Agreed provisional finding:** The map does not directly differentiate transmission of information from cultivation of practical knowing through participation. This is a representational limitation, not a demonstrated conceptual failure; no map revision.
 - **For the chapter:** The enquiry raises whether bodily knowing's communicability is obscured by assumptions that knowing is detachable from practice. This is a question, not a proven claim that bodily knowing cannot be articulated.
-- **Parked:** A human/robot comparison involving programming and machine learning is retained as [candidate C15](future-tests/candidate-pool.md), not folded into BT-06. [Full record](boundary-tests/BT-06-communicating-bodily-knowing.md).
+- **Parked:** A human/robot comparison involving programming and machine learning is retained as [candidate C15](boundary-tests/candidate-pool.md), not folded into BT-06. [Full record](boundary-tests/BT-06-communicating-bodily-knowing.md).
 
 ## 5 November 2026 – BT-05 closure and future test pool
 
 - **BT-05 provisionally concluded:** Merleau-Ponty's account of ordinary bodily habit accommodates the light-switch example primarily under lived body / phenomenology. This shows descriptive usefulness but limited discriminatory power; no map change.
 - **Practice:** Habit brings training, repetition and developing embodied capacities back into view without implying increasing degrees of embodiment.
 - **Parked for future tests:** Bodily knowing versus articulating that knowing, and kinds of knowing versus modes of producing evidence. These connect closely to the chapter's body problem argument.
-- **Candidate pool:** Added [fourteen unnumbered proposals](future-tests/candidate-pool.md) from BT-01 to BT-05 and the simpler options discussed today. Their recorded origins are intended to trace how questions develop.
+- **Candidate pool:** Added [fourteen unnumbered proposals](boundary-tests/candidate-pool.md) from BT-01 to BT-05 and the simpler options discussed today. Their recorded origins are intended to trace how questions develop.
 - **Selection principle:** Prefer tests that both challenge or clarify the map and develop the chapter's argument. The pool is not a committed sequence, and no new numbered test has been opened.
 
 ## 5 November 2026 – BT-04 provisionally concluded
