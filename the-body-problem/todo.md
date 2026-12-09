@@ -6,7 +6,7 @@ Update: 9 December 2026
 Sdh/SE met online (90 minutes) / next meeting Monday 11/1/27 from 09:00 - 10:30 GMT
 - [ ] SdH: continue the cover blurb work
 - [ ] SE: curate 10 boundary tests as a overview of the process (currently have 7 in different states, but some of these need to be removed/updated)
-- [ ] SE: do an initial version of combining the BTs with SdH's jacket blurb work -- a 'squeeze test'
+- [x] SE: do an initial version of combining the BTs with SdH's jacket blurb work -- a 'squeeze test' **Done 9 December 2026, renamed cross test: [CT-01](boundary-tests/CT-01-published-blurbs.md)**
 - [ ] SE: considering a 'mini-essay' newsletter to write up his experiences of the process
 
 Updated: 26 November 2026

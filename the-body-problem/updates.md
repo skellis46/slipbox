@@ -4,6 +4,15 @@ Brief session summaries by SE and SdH, newest first. **To add one:** put a new d
 
 *Merged on 9 December 2026 from `updates for SdH.md` (SE's summaries for SdH) and `updates for SE.md` (SdH's summaries for SE). SE's entries from 8 October to 5 November 2026 were written by LLM (ChatGPT) and from 19 November by LLM (Claude); SdH's entries are by SdH.*
 
+## 9 December 2026, 12:50 GMT – first cross test: published blurbs (SE)
+
+*Written by LLM (Claude) for SE. For information; nothing here needs your approval.*
+
+- **What:** SE and LLM (Claude) read the findings of BT-01 to BT-07 against your ten published blurbs, with the map kept in the background. First called a "squeeze test"; renamed cross test. [Record](boundary-tests/CT-01-published-blurbs.md).
+- **Sharpest tension:** in BT-05 habit is the body's competence; in Tufnell and Crickmay's blurb it is a "rut" to be set loose from. SE agrees with this reading.
+- **Left open:** two tests (BT-01 and BT-07) now point to the map having no place for documents and archives as evidence; and "embodiment" appears in none of the blurbs, which may be a finding or only a fact about the genre.
+- **Status:** a standalone first pass, left as is. No change to the map or to any boundary test.
+
 ## 9 December 2026, 12:25 GMT – fewer files (SE)
 
 *Written by LLM (Claude) for SE. For information; nothing here needs your approval.*

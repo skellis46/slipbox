@@ -36,6 +36,7 @@ Each test takes one bounded example and tries to place it on the map without cha
 - [Chapter proposal](20260204%20-%20the%20body%20problem%20-%20ellis%20and%20delahunta.md), 4 February 2026
 - The two maps: [simpler](embodiment_map_simpler.png) and [multidimensional](embodiment_map_multidimensional.png)
 - [Candidate pool](boundary-tests/candidate-pool.md): possible future boundary tests
+- [Cross test CT-01](boundary-tests/CT-01-published-blurbs.md): the boundary-test findings read against SdH's published blurbs, 9 December 2026 (standalone, not a boundary test)
 - [Quotation notes](quotes/about-quotes.md)
 - Trade literature (SdH): [description, assumptions and questions](analogue_trade/trade_literature.md), [jacket cover blurbs](analogue_trade/TL_jacket_cover_blurbs.md) and [The Body Problem in a Nutshell](analogue_trade/The_Body_Problem_in_a_Nutshell.md), SdH's narrative of 20 November 2026
 - [Git workflow](git%20workflow.md)
