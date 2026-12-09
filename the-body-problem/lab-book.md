@@ -21,11 +21,13 @@ Heading format: `YYYY-MM-DD HH:mm GMT/BST | Type | Status | Scope`. Where the ti
 
 ### 2026-12-09 12:20 GMT | Convention | Agreed (SE) | Project-wide
 
-**Fewer files to update:** the [README](README.md) now holds the overview (the aim, the role of the boundary tests and a plain-English summary of each test), the conventions, the end-of-session routine and the instructions for LLMs, previously in `llm-handoff.md` (removed). `current-summary.md` became [map-boundary-test-method.md](map-boundary-test-method.md): premises, distinctions and how a boundary test is run, which rarely change. It covers SE's boundary testing, not SdH's trade-literature work. Its "Current position" section was replaced by the README overview. The candidate pool moved from `future-tests/` into `boundary-tests/`. At the end of a session three things are updated: the test file worked on, its line in the README and updates for SdH. Each test file is the main record of its status.
+**Fewer files to update:** the [README](README.md) now holds the overview (the aim, the role of the boundary tests and a plain-English summary of each test), the conventions, the end-of-session routine and the instructions for LLMs, previously in `llm-handoff.md` (removed). `current-summary.md` became [map-boundary-test-method.md](map-boundary-test-method.md): premises, distinctions and how a boundary test is run, which rarely change. It covers SE's boundary testing, not SdH's trade-literature work. Its "Current position" section was replaced by the README overview. The candidate pool moved from `future-tests/` into `boundary-tests/`. At the end of a session three things are updated: the test file worked on, its line in the README and the updates file. Each test file is the main record of its status.
 
 **Candidate pool:** cut to live candidates (C07b, C08, C09, C10, C11, C14, C15, C16). Used or dropped candidates keep one line each, with their original question, in a retired list. IDs are never reused or renumbered, so earlier references still resolve. The C08 note mentioned in the 26 November 12:45 entry is now condensed into C08's row.
 
 **Historical records:** the working records in BT-03 and BT-04 were removed to keep those files readable. Because the repository is public, an archive folder would not be private, so the git history holds them. Each file ends with a link to its full version at commit `838adc6`. BT-03's record is the main first-hand evidence of drift (see the 2026-10-14 Drift entry).
+
+**Updates:** `updates for SdH.md` (SE's summaries) and `updates for SE.md` (SdH's summaries) were merged into one [updates](updates.md) file, newest first, each entry signed (SE) or (SdH).
 
 **Links:** links in earlier entries and files were pointed at the new locations; their wording was left as written.
 
@@ -95,7 +97,7 @@ Heading format: `YYYY-MM-DD HH:mm GMT/BST | Type | Status | Scope`. Where the ti
 
 **SdH joins the repository:** SdH was set up to work in GitHub, with a new `analogue_trade` folder for the trade literature and a [git workflow](git%20workflow.md) to follow each time. SE and SdH agreed to work separately for now and to use branches when working on a document together.
 
-*Entry added by LLM (Claude) on 26 November 2026 from [updates for SE](updates%20for%20SE.md) (written by SdH) of 16 October.*
+*Entry added by LLM (Claude) on 26 November 2026 from [updates for SE](updates.md) (written by SdH) of 16 October.*
 
 ### 2026-10-14 | Drift | Recorded 26 November 2026 | BT-03
 

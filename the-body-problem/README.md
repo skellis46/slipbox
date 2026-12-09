@@ -31,7 +31,7 @@ Each test takes one bounded example and tries to place it on the map without cha
 - [Map boundary test method](map-boundary-test-method.md): SE's premises, distinctions and how a boundary test is run (not SdH's trade-literature work)
 - [To do](todo.md): what is next
 - [Lab book](lab-book.md): changes to the map, method and conventions, and instances of drift
-- [Updates for SdH](updates%20for%20SdH.md) and [updates for SE](updates%20for%20SE.md): brief session summaries
+- [Updates](updates.md): brief session summaries by SE and SdH, newest first
 - [Meeting notes](meeting-notes-sdh-se.md): SE and SdH's meetings, newest first
 - [Chapter proposal](20260204%20-%20the%20body%20problem%20-%20ellis%20and%20delahunta.md), 4 February 2026
 - The two maps: [simpler](embodiment_map_simpler.png) and [multidimensional](embodiment_map_multidimensional.png)
@@ -44,7 +44,7 @@ Each test takes one bounded example and tries to place it on the map without cha
 
 1. Update the boundary-test file you worked on (its header and "Where it stands").
 2. Update that test's line in the [overview](#the-boundary-tests) above.
-3. Add a dated entry, newest first, to [updates for SdH](updates%20for%20SdH.md).
+3. Add a dated entry at the top of [updates](updates.md), signed (SE) or (SdH).
 
 Add a [lab book](lab-book.md) entry only for a change to the map, the method or the conventions, or for an instance of drift.
 
@@ -69,7 +69,7 @@ Prompt to start a session:
 > Let's resume work on The Body Problem (SE and SdH). Request access to /Users/skiptime/Resilio_ske_Drive/zettel. Check git status against origin/master and report anything uncommitted, unpushed or behind. Then read the "Working with an LLM" section of the-body-problem/README.md and follow it. You cannot push: SE commits and pushes in Sublime Merge.
 
 - Report the git status first. The source of truth is this folder on the `master` branch of `skellis46/slipbox`, not conversational memory.
-- Read this README, the [map boundary test method](map-boundary-test-method.md), any open boundary test, the latest [lab book](lab-book.md) and [updates for SdH](updates%20for%20SdH.md) entries and the [to do](todo.md) list.
+- Read this README, the [map boundary test method](map-boundary-test-method.md), any open boundary test, the latest [lab book](lab-book.md) and [updates](updates.md) entries and the [to do](todo.md) list.
 - Do not open a new test until SE has selected one. Before placing anything on the map, agree the exact question and what would count as each outcome. If a map change is proposed, test against the current map first, then the revised one.
 - Question and provoke. Do not write large amounts of text unless asked, and do not drive the process. Number questions. Show SE the actual text before asking for a view on it.
 - Never invent sources, quotations, page numbers or verification. Never guess which LLM wrote earlier text.

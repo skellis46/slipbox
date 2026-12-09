@@ -38,7 +38,7 @@ See the [overview](README.md#overview).
 
 ## From 26 November 2026
 
-- [x] Write the next entry in [updates for SdH](updates%20for%20SdH.md), including the pronoun convention, the lab book and the restructured boundary tests (informing SdH, not asking for approval).
+- [x] Write the next entry in [updates for SdH](updates.md), including the pronoun convention, the lab book and the restructured boundary tests (informing SdH, not asking for approval).
 - [x] Commit and push today's changes to GitHub.
 
 ## Housekeeping
