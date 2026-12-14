@@ -10,7 +10,7 @@
 
 3. Also potential connection to Motion Bank meeting. In the context of media design education (HS Mainz) vibe coding means that software tool crafting has to be rethought completely. Possibility to introduce "movement" as a core design component. Connection to Lise Hansen in Oslo. Plans are to establish the Motion Bank Institute in 2027.
 
-4. Couple of miscellaneous connected thoughts: [Bots are the only ones reading books these days](https://kottke.org/26/12/are-the-bots-the-only-ones-reading-books-these-days). The experience of running into this propositional machine / this cognitive machine [The Body Problem in a Nutshell](analogue_trade/The_Body_Problem_in_a_Nutshell.md)). ["don't know if a piece of writing has been bodied or not"] (https://www.thenewatlantis.com/publications/why-we-will-not-publish-ai-writing)
+4. Couple of miscellaneous connected thoughts: [Bots are the only ones reading books these days](https://kottke.org/26/12/are-the-bots-the-only-ones-reading-books-these-days). The experience of running into this propositional machine / this cognitive machine [The Body Problem in a Nutshell](analogue_trade/The_Body_Problem_in_a_Nutshell.md). ["don't know if a piece of writing has been bodied or not"](https://www.thenewatlantis.com/publications/why-we-will-not-publish-ai-writing)
 
 **meeting notes not completed the rest to follow** 
 
