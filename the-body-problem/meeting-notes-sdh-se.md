@@ -12,7 +12,7 @@
 
 4. Couple of miscellaneous connected thoughts: [Bots are the only ones reading books these days](https://kottke.org/26/12/are-the-bots-the-only-ones-reading-books-these-days). The experience of running into this propositional machine / this cognitive machine [The Body Problem in a Nutshell](analogue_trade/The_Body_Problem_in_a_Nutshell.md). ["don't know if a piece of writing has been bodied or not"](https://www.thenewatlantis.com/publications/why-we-will-not-publish-ai-writing)
 
-**meeting notes not completed the rest to follow** 
+5. TL Jacket Blurb reflections: these blurbs not written with LLMs, possibly build a narrative related to 'before and after' meaning before and after LLMs). The asymmetry is so present in this process.
 
 ## 20261120 - online
 
