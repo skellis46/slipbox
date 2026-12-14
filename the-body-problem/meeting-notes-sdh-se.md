@@ -1,5 +1,19 @@
 # meeting-notes-sdh-se
 
+## 20261209 - online
+
+**Combined: Simon and Scott**
+
+1. We discussed positioning our work on TBP as preparation for an ambitious research project on human-machine asymmetries (see: Being a Body essay). Dance as a potential case study given the peculiarity of dance practice.
+
+2. This connects to Leuven on methods workshop reflection (adding a few notes from Jonas meeting). No longer need to validate dance as a research approach/ method. Interdisciplinary projects are question driven. Shift focus to research design. [Audit Traces/ Bridging Model for Interdisciplinary Research P. Barnard and S. deLahunta](https://journals.sagepub.com/doi/10.1080/03080188.2017.1381226) 
+
+3. Also potential connection to Motion Bank meeting. In the context of media design education (HS Mainz) vibe coding means that software tool crafting has to be rethought completely. Possibility to introduce "movement" as a core design component. Connection to Lise Hansen in Oslo. Plans are to establish the Motion Bank Institute in 2027.
+
+4. Couple of miscellaneous connected thoughts: [Bots are the only ones reading books these days](https://kottke.org/26/12/are-the-bots-the-only-ones-reading-books-these-days). The experience of running into this propositional machine / this cognitive machine [The Body Problem in a Nutshell](analogue_trade/The_Body_Problem_in_a_Nutshell.md)). ["don't know if a piece of writing has been bodied or not"] (https://www.thenewatlantis.com/publications/why-we-will-not-publish-ai-writing)
+
+**meeting notes not completed the rest to follow** 
+
 ## 20261120 - online
 
 **Scott:**
